@@ -1,0 +1,37 @@
+body {
+  background: #10121c;
+  color: white;
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+header {
+  background: #191d2b;
+  padding: 25px;
+  text-align: center;
+}
+
+h1 {
+  color: #00e5ff;
+}
+
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+input {
+  width: 80%;
+  padding: 15px;
+  border-radius: 10px;
+  border: none;
+}
+
+button {
+  background: #00bcd4;
+  padding: 14px 25px;
+  border: none;
+  border-radius: 10px;
+}
